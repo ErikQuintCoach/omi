@@ -1,0 +1,12 @@
+OMIS SCHWEDISCHKALENDER: VERÖFFENTLICHEN
+
+1. Auf https://github.com/new ein PUBLIC Repository mit exakt dem Namen "omi" erstellen.
+2. Alle Dateien aus diesem ZIP entpacken und in das Hauptverzeichnis des Repos hochladen.
+3. Settings > Pages > Deploy from branch > main > /(root) > Save.
+4. Unter https://erikquintcoach.github.io/omi/ testen.
+5. QR-Code der Geschenkekarte funktioniert erst nach der Veröffentlichung.
+
+WICHTIG: GitHub Pages ist öffentlich. Alle hochgeladenen Audiodateien sind durch direkte Dateilinks abrufbar.
+In dieser Geschenkversion ist der Vorschauparameter ?review=1 deaktiviert, damit künftige Wochen nicht über den Kalender vorzeitig sichtbar sind.
+Die Website aktualisiert den sichtbaren Wochentext automatisch, die Audios liegen schon im Repository.
+Du kannst später index.html und Audios aktualisieren, ohne den QR-Code neu zu drucken.
